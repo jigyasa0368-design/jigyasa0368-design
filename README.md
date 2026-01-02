@@ -9,7 +9,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/jigyasa-5aa840318/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jigyasa ." height="30" width="40" /></a>
+<a href="https://linkedin.com/in/jigyasa ." target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jigyasa ." height="30" width="40" /></a>
 <a href="https://instagram.com/jigyasaaa_7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="jigyasaaa_7" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/jigyasaaa_0368" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="jigyasaaa_0368" height="30" width="40" /></a>
 <a href="https://auth.geeksforgeeks.org/user/@jigyash45l" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="@jigyash45l" height="30" width="40" /></a>
