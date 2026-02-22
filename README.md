@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm jigyasa</h1>
-<h3 align="center">I'm currently pursuing BTech at SRM University Also interested in web development 💻 and problem solving</h3>
+<h3 align="center">I'm currently pursuing BTech at SRM University Also interested in web development, machine learning 💻 and problem solving</h3>
 
 - 🌱 I’m currently learning **web development**
 
